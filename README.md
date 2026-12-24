@@ -25,7 +25,7 @@
 
 Brofinity is a Windows desktop app for **TikTok Live** streamers that turns viewer interactions into real-time actions in your games. The app is built with **Rust (Tauri)**.
 
-Viewer sends a gift? **A tank spawns.** Viewer follows? **A helicopter crashes down.** Viewer types a keyword? **The wheel spins.** You control it all.
+Viewer sends a gift? **An action fires.** Viewer follows? **A sound effect plays.** Viewer types a keyword? **The wheel spins.** You control it all.
 
 ---
 
@@ -36,11 +36,6 @@ Viewer sends a gift? **A tank spawns.** Viewer follows? **A helicopter crashes d
 - Send events through webhooks or keyboard presses
 - Cooldown, repeat count, and sound effects
 - Simulate triggers without going live
-
-### 🎮 Game Integrations
-- **GTA V**: install the automation mod from the app (Pro Max)
-- **GTA VI**: spawn armed peds from your live
-- **Roblox**: connect your game with chat commands
 
 ### 🎬 OBS / TikTok Studio Overlays
 Paste them directly as a Browser Source: spin wheel, leaderboard, chat, coin counter, like counter, and more.
@@ -67,7 +62,6 @@ Available in 13 languages.
 | OBS Overlays | ✅ | ✅ | ✅ |
 | Analytics | ✅ | ✅ | ✅ |
 | Google Drive Backup | ❌ | ✅ | ✅ |
-| GTA V Automation Mod | ❌ | ❌ | ✅ |
 | Priority Support | ❌ | ✅ | ✅ |
 
 > ⭐ Upgrade from the **Billing** page inside the app.
@@ -80,7 +74,7 @@ Available in 13 languages.
 - Windows 10 / 11 (64-bit)
 - Minimum 4GB RAM
 - Stable internet connection
-- The game you want to control (only for game integrations)
+- The game you want to control
 
 ### Installation Steps
 1. Download `BROFINITY.exe` from **[Releases](https://github.com/brofinity/brofinity/releases/latest)**
@@ -128,7 +122,6 @@ Found a bug or have a great feature idea?
 - ✅ Rebuilt in Rust (Tauri)
 - ✅ TikTok Live integration
 - ✅ Events and Actions
-- ✅ GTA V, GTA VI, and Roblox integrations
 - ✅ OBS overlays
 - ✅ TTS and music requests
 - ✅ Analytics and Activity Log
