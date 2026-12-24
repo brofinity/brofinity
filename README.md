@@ -6,9 +6,9 @@
 
 ### 🎮 TikTok Live — Interactive Game Controller
 
-**Turn your TikTok Live gifts, follows, and chat into real actions in your favorite game, in real-time.**
+**Turn your TikTok Live gifts, follows, and chat into real actions in your games, in real-time.**
 
-[![Version](https://img.shields.io/badge/version-v1.3.8-c77dff?style=for-the-badge&logo=github)](https://github.com/brofinity/brofinity/releases)
+[![Version](https://img.shields.io/badge/version-v1.0.0-c77dff?style=for-the-badge&logo=github)](https://github.com/brofinity/brofinity/releases)
 [![Platform](https://img.shields.io/badge/platform-Windows-00e5ff?style=for-the-badge&logo=windows)](https://github.com/brofinity/brofinity/releases)
 [![TikTok](https://img.shields.io/badge/TikTok-Live-ff3c5c?style=for-the-badge&logo=tiktok)](https://github.com/brofinity/brofinity/releases)
 [![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord)](https://discord.com/invite/YRrXtS3QNG)
@@ -23,7 +23,7 @@
 
 ## ✨ What is Brofinity?
 
-Brofinity is a desktop app for **TikTok Live** streamers that turns viewer interactions into real-time chaos inside your favorite game.
+Brofinity is a Windows desktop app for **TikTok Live** streamers that turns viewer interactions into real-time actions in your games. The app is built with **Rust (Tauri)**.
 
 Viewer sends a gift? **A tank spawns.** Viewer follows? **A helicopter crashes down.** Viewer types a keyword? **The wheel spins.** You control it all.
 
@@ -31,46 +31,46 @@ Viewer sends a gift? **A tank spawns.** Viewer follows? **A helicopter crashes d
 
 ## 🚀 Key Features
 
-### ⚡ Spawn Events
-Connect TikTok Live actions to GTA V events you define yourself.
-- Gift → spawn vehicles, weather, NPCs, explosives, and more (GTA V, etc.)
-- Follow, Share, Like → trigger different events
-- Custom chat keywords → trigger anything you want
+### ⚡ Events & Actions
+- Trigger from gifts, follows, shares, likes, or chat keywords
+- Send events through webhooks or keyboard presses
+- Cooldown, repeat count, and sound effects
+- Simulate triggers without going live
 
-### 🎯 Activity System
-Set up different trigger types with full flexibility:
-- Multiple triggers per event
-- Repeat count & cooldown
-- Sound effect per trigger
+### 🎮 Game Integrations
+- **GTA V**: install the automation mod from the app (Pro Max)
+- **GTA VI**: spawn armed peds from your live
+- **Roblox**: connect your game with chat commands
 
-### 🎬 OBS / TikTok Studio Overlay
-All overlays can be pasted directly as a Browser Source:
-- Real-time Spin Wheel
-- "Now Spawning" notification
-- Viewer leaderboard
+### 🎬 OBS / TikTok Studio Overlays
+Paste them directly as a Browser Source: spin wheel, leaderboard, chat, coin counter, like counter, and more.
 
-### 📊 Analytics & Activity Log
-Track all your live activity in real-time:
-- Gift tracker
-- Spawn history
-- Viewer interaction log
+### 🎧 Stream Tools
+- Text-to-Speech with voice and filter settings
+- Music requests from chat
+- Gift Library
+- Analytics and Activity Log
+- Who's Live
+- Save / Load config
 
-### 💾 Save / Load Config
-Save and load presets for different stream setups.
+### 🌍 Multi-language
+Available in 13 languages.
 
 ---
 
-## 🆓 FREE vs ⭐ PRO
+## 🆓 FREE vs ⭐ PRO vs 🔥 PRO MAX
 
-| Feature | FREE | PRO |
-|-------|------|-----|
-| Spawn Events | 8 events | ∞ Unlimited |
-| Activities | 8 activities | ∞ Unlimited |
-| OBS Overlay | ✅ | ✅ |
-| Analytics | ✅ | ✅ |
-| Priority Support | ❌ | ✅ |
+| Feature | FREE | PRO | PRO MAX |
+|-------|------|-----|---------|
+| Events | 8 | ∞ Unlimited | ∞ Unlimited |
+| Actions | 8 | ∞ Unlimited | ∞ Unlimited |
+| OBS Overlays | ✅ | ✅ | ✅ |
+| Analytics | ✅ | ✅ | ✅ |
+| Google Drive Backup | ❌ | ✅ | ✅ |
+| GTA V Automation Mod | ❌ | ❌ | ✅ |
+| Priority Support | ❌ | ✅ | ✅ |
 
-> ⭐ Upgrade to PRO
+> ⭐ Upgrade from the **Billing** page inside the app.
 
 ---
 
@@ -79,15 +79,14 @@ Save and load presets for different stream setups.
 ### Requirements
 - Windows 10 / 11 (64-bit)
 - Minimum 4GB RAM
-- GTA V (Steam / Epic / Rockstar)
 - Stable internet connection
-  
+- The game you want to control (only for game integrations)
 
 ### Installation Steps
-1. Download the latest installer from **[Releases](https://github.com/brofinity/brofinity/releases)**
-2. Run the `.exe` file → follow the installation steps
-3. Open Brofinity → Log in with your TikTok account
-4. Set up your events however you like
+1. Download `BROFINITY.exe` from **[Releases](https://github.com/brofinity/brofinity/releases/latest)**
+2. Run it and follow the installation steps
+3. Open Brofinity and sign in
+4. Set up your events and actions
 5. Go live and enjoy the chaos! 🔥
 
 ---
@@ -96,19 +95,18 @@ Save and load presets for different stream setups.
 
 ```
 1. Open Brofinity
-2. Connect to TikTok Live
-3. Go to the "Event" page → add a spawn event
-4. Choose a trigger: Gift / Follow / Like / Chat keyword
-5. Choose a game action: spawn vehicle, weather, NPC, etc.
-6. Click "GO LIVE" → start streaming!
+2. Connect to your TikTok Live
+3. Go to the "Event" page and add an event (webhook or keyboard)
+4. Go to the "Action" page and choose a trigger: Gift / Follow / Like / Chat
+5. Test it on the "Simulate" page
+6. Start streaming!
 ```
 
 ---
 
 ## 🔄 App Updates
 
-Brofinity will automatically notify you when a new version is available.
-Click the notification → download the latest version from the Releases page.
+Brofinity checks for new versions and downloads them in the background. The update installs when you choose to restart, or when you close the app.
 
 ---
 
@@ -126,15 +124,17 @@ Found a bug or have a great feature idea?
 
 ## 📋 Changelog
 
-### v1.3.8 — Initial Release
-- ✅ Spawn Event system
-- ✅ Activity system
+### v1.0.0: Initial Release
+- ✅ Rebuilt in Rust (Tauri)
 - ✅ TikTok Live integration
-- ✅ OBS overlay support
-- ✅ Analytics & Activity Log
+- ✅ Events and Actions
+- ✅ GTA V, GTA VI, and Roblox integrations
+- ✅ OBS overlays
+- ✅ TTS and music requests
+- ✅ Analytics and Activity Log
 - ✅ Save / Load config
-- ✅ FREE & PRO tier
-- ✅ Auto update checker
+- ✅ FREE, PRO, and PRO MAX tiers
+- ✅ Auto update
 
 ---
 
