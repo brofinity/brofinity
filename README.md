@@ -15,7 +15,7 @@
 
 <br/>
 
-[📥 Download](https://github.com/brofinity/brofinity/releases) · [💬 Discord](https://discord.com/invite/YRrXtS3QNG) · [🐛 Bug Report](https://discord.com/invite/YRrXtS3QNG) · [💡 Feature Request](https://discord.com/invite/YRrXtS3QNG)
+[📥 Download Setup](https://github.com/brofinity/brofinity/releases/download/v1.0.0/BROFINITY-Setup.exe) · [💬 Discord](https://discord.com/invite/YRrXtS3QNG) · [🐛 Bug Report](https://discord.com/invite/YRrXtS3QNG) · [💡 Feature Request](https://discord.com/invite/YRrXtS3QNG)
 
 </div>
 
@@ -70,14 +70,19 @@ Available in 13 languages.
 
 ## 📥 Download & Install
 
+### 👉 [⬇️ Download Setup (BROFINITY-Setup.exe)](https://github.com/brofinity/brofinity/releases/download/v1.0.0/BROFINITY-Setup.exe)
+
+> You only need `BROFINITY-Setup.exe`. No other files from the release page are required.
+
 ### Requirements
 - Windows 10 / 11 (64-bit)
+- Microsoft Edge or Google Chrome
 - Minimum 4GB RAM
 - Stable internet connection
 - The game you want to control
 
 ### Installation Steps
-1. Download `BROFINITY.exe` from **[Releases](https://github.com/brofinity/brofinity/releases/latest)**
+1. Download [`BROFINITY-Setup.exe`](https://github.com/brofinity/brofinity/releases/download/v1.0.0/BROFINITY-Setup.exe)
 2. Run it and follow the installation steps
 3. Open Brofinity and sign in
 4. Set up your events and actions
